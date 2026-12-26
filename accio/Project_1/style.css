@@ -1,0 +1,192 @@
+ * {
+     margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+ }
+
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fcaf02;
+  color: #000000;
+  padding: 18px 56px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 36px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.intro-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 64px 56px;
+  gap: 48px;
+}
+
+.intro-text {
+  flex: 1;
+}
+
+.intro-text h1 {
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.intro-text p {
+  font-size: 18px;
+  line-height: 1.55;
+  margin-bottom: 32px;
+  color: #ffffff;
+}
+
+.intro-image {
+  flex: 0 0 42%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.intro-image img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  display: block;
+}
+
+.btn-primary {
+  background-color: #fcaf02;
+  color: #000000;
+  border: none;
+  padding: 14px 64px;
+  border-radius: 30px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.contact-section {
+  padding: 36px 56px 56px;
+}
+
+.contact-section h2 {
+  color: #fcaf02;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.input-row {
+  display: flex;
+  gap: 24px;
+}
+
+
+.contact-form input {
+  width: 100%;
+  padding: 16px 28px;
+  background-color: transparent;
+  border: 1.5px solid #fcaf02;
+  border-radius: 35px;
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.contact-form input::placeholder {
+  color: #fcaf02;
+  opacity: 1;
+}
+
+.contact-form input:focus {
+  outline: none;
+}
+
+.contact-form button {
+  align-self: center;
+  margin-top: 12px;
+}
+
+/* 4. Table Section */
+.table-section {
+  padding: 36px 56px 80px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fcaf02;
+  border: 1.5px solid #fcaf02;
+  font-size: 18px;
+}
+
+th,
+td {
+  border-left: 1.5px solid #fcaf02;
+  border-right: 1.5px solid #fcaf02;
+  padding: 16px 28px;
+  text-align: left;
+  font-weight: 400;
+}
+
+.col-sno {
+  width: 90px;
+  text-align: center;
+}
+
+.col-name {
+  width: 30%;
+}
+
+thead tr {
+  border-bottom: 1.5px solid #fcaf02;
+}
+
+tbody tr:first-child td {
+  padding-top: 24px;
+}
+
+tbody tr:last-child td {
+  padding-bottom: 24px;
+}
+
+tfoot tr {
+  background-color: #fcaf02;
+  color: #000000;
+}
+
+tfoot td {
+  border-left: 1.5px solid #000000;
+  border-right: 1.5px solid #000000;
+  font-weight: 500;
+}
